@@ -24,9 +24,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Segoe UI",Ro
 a{color:var(--acc)}
 header{background:var(--head);color:var(--headink);padding:40px 20px 28px;border-bottom:1px solid var(--line)}
 header .wrap{position:relative}
-#theme{position:absolute;top:0;right:0;width:40px;height:40px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:50%;padding:0;cursor:pointer}#theme svg{width:20px;height:20px}
+#theme{margin-left:auto;width:38px;height:38px;flex:none;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:50%;padding:0;cursor:pointer}#theme svg{width:20px;height:20px}
 .wrap{max-width:1040px;margin:auto}
-header h1{margin:0;padding-right:52px;font-size:clamp(28px,5vw,42px);line-height:1.1;letter-spacing:-.01em}
+header h1{margin:0;font-size:clamp(28px,5vw,42px);line-height:1.1;letter-spacing:-.01em}
 header p{margin:10px 0 0;color:var(--headmut);font-size:18px;max-width:640px}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;gap:8px;flex-wrap:wrap;padding:12px 20px}
@@ -61,23 +61,26 @@ footer{border-top:1px solid var(--line);padding:22px 20px;color:var(--mut);font-
 @media (max-width:620px){.book{grid-template-columns:1fr}.book img{max-width:190px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 a.home{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 16px 0 13px;border:1px solid var(--line);background:var(--card);color:var(--ink)!important;border-radius:999px;text-decoration:none!important;font-size:15px;font-weight:600}a.home svg{width:18px;height:18px}
-header a.home{margin-bottom:18px}
+#cats{display:flex;gap:8px;flex-wrap:wrap}nav .wrap{align-items:center}nav a.home{height:38px}
+@media (max-width:700px){#cats{order:3;flex-basis:100%}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-<button id="theme" type="button" aria-label="Switch between light and dark mode" title="Dark mode"></button>
-<a class="home" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>Home</a>
 <h1>Abdeslam Jamai</h1>
 <p>Professor of Sociolinguistics<br>Ibn Zohr University, Agadir. Morocco<br>Books, Textbooks and Study Apps<br>Free to read, download and share</p>
 </div></header>
 
-<nav aria-label="Categories"><div class="wrap" id="cats">
+<nav aria-label="Categories"><div class="wrap">
+<a class="home" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>Home</a>
+<div id="cats">
 <button aria-pressed="true" data-c="all">All</button>
 <button aria-pressed="false" data-c="books">Books</button>
 <button aria-pressed="false" data-c="courses">Courses</button>
 <button aria-pressed="false" data-c="data">Research data</button>
 <button aria-pressed="false" data-c="about">About</button>
+</div>
+<button id="theme" type="button" aria-label="Switch between light and dark mode" title="Dark mode"></button>
 </div></nav>
 
 <main class="wrap">
