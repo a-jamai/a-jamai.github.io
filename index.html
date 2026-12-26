@@ -24,9 +24,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Segoe UI",Ro
 a{color:var(--acc)}
 header{background:var(--head);color:var(--headink);padding:40px 20px 28px;border-bottom:1px solid var(--line)}
 header .wrap{position:relative}
-#theme{position:absolute;top:0;right:0;font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer}
+#theme{position:absolute;top:0;right:0;width:40px;height:40px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:50%;padding:0;cursor:pointer}#theme svg{width:20px;height:20px}
 .wrap{max-width:1040px;margin:auto}
-header h1{margin:0;padding-right:120px;font-size:clamp(28px,5vw,42px);line-height:1.1;letter-spacing:-.01em}
+header h1{margin:0;padding-right:52px;font-size:clamp(28px,5vw,42px);line-height:1.1;letter-spacing:-.01em}
 header p{margin:10px 0 0;color:var(--headmut);font-size:18px;max-width:640px}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;gap:8px;flex-wrap:wrap;padding:12px 20px}
@@ -64,7 +64,7 @@ footer{border-top:1px solid var(--line);padding:22px 20px;color:var(--mut);font-
 </head>
 <body>
 <header><div class="wrap">
-<button id="theme" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+<button id="theme" type="button" aria-label="Switch between light and dark mode" title="Dark mode"></button>
 <h1>Abdeslam Jamai</h1>
 <p>Professor of Sociolinguistics<br>Ibn Zohr University, Agadir. Morocco<br>Books, Textbooks and Study Apps<br>Free to read, download and share</p>
 </div></header>
@@ -151,7 +151,8 @@ footer{border-top:1px solid var(--line);padding:22px 20px;color:var(--mut);font-
 (function(){
   var b=document.getElementById('theme'),r=document.documentElement;
   function dark(){return r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
-  function label(){b.textContent=dark()?'Light mode':'Dark mode'}
+  var moon='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',sun='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>';
+  function label(){var d=dark();b.innerHTML=d?sun:moon;b.title=d?'Light mode':'Dark mode'}
   b.addEventListener('click',function(){r.dataset.theme=dark()?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}label()});
   label();
 })();
