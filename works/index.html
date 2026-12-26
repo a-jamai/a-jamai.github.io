@@ -60,11 +60,14 @@ footer{border-top:1px solid var(--line);padding:22px 20px;color:var(--mut);font-
 [hidden]{display:none!important}
 @media (max-width:620px){.book{grid-template-columns:1fr}.book img{max-width:190px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a.home{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 16px 0 13px;border:1px solid var(--line);background:var(--card);color:var(--ink)!important;border-radius:999px;text-decoration:none!important;font-size:15px;font-weight:600}a.home svg{width:18px;height:18px}
+header a.home{margin-bottom:18px}
 </style>
 </head>
 <body>
 <header><div class="wrap">
 <button id="theme" type="button" aria-label="Switch between light and dark mode" title="Dark mode"></button>
+<a class="home" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>Home</a>
 <h1>Abdeslam Jamai</h1>
 <p>Professor of Sociolinguistics<br>Ibn Zohr University, Agadir. Morocco<br>Books, Textbooks and Study Apps<br>Free to read, download and share</p>
 </div></header>
@@ -78,7 +81,7 @@ footer{border-top:1px solid var(--line);padding:22px 20px;color:var(--mut);font-
 </div></nav>
 
 <main class="wrap">
-<aside class="callbox" aria-label="Call for chapters"><div><b>Call for chapters: AI in Academia and Education</b><span>Open-access edited volume, LARLANCO · proposals due 15 March 2027</span></div><a class="btn main" href="/call-for-chapters/">Read the call</a></aside>
+<aside class="callbox" id="callbox" aria-label="Call for chapters"><div><b>Call for chapters: AI in Academia and Education</b><span>Open-access edited volume, LARLANCO · proposals due 15 March 2027</span></div><a class="btn main" href="/call-for-chapters/">Read the call</a></aside>
 
 
 <section data-cat="books" id="books">
@@ -160,7 +163,7 @@ footer{border-top:1px solid var(--line);padding:22px 20px;color:var(--mut);font-
   var bs=document.querySelectorAll('#cats button'),ss=document.querySelectorAll('main section');
   function show(c){
     bs.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.c===c))});
-    ss.forEach(function(s){s.hidden=!(c==='all'||s.dataset.cat===c)});
+    ss.forEach(function(s){s.hidden=!(c==='all'||s.dataset.cat===c)});var cb=document.getElementById('callbox');if(cb)cb.hidden=(c!=='all');
   }
   bs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.c);try{history.replaceState(null,'',b.dataset.c==='all'?location.pathname:'#'+b.dataset.c)}catch(e){}})});
   var h=location.hash.slice(1);if(['books','courses','data','about'].indexOf(h)>=0)show(h);
