@@ -63,6 +63,8 @@ footer{border-top:1px solid var(--line);padding:22px 20px;color:var(--mut);font-
 a.home{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 16px 0 13px;border:1px solid var(--line);background:var(--card);color:var(--ink)!important;border-radius:999px;text-decoration:none!important;font-size:15px;font-weight:600}a.home svg{width:18px;height:18px}
 #cats{display:flex;gap:8px;flex-wrap:wrap}nav .wrap{align-items:center}nav a.home{height:38px}
 @media (max-width:700px){#cats{order:3;flex-basis:100%}}
+.cc{display:grid;grid-template-columns:140px 1fr;gap:20px;align-items:start}.ccover img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.14);transition:transform .15s}.ccover:hover img,.ccover:focus-visible img{transform:translateY(-3px)}
+@media (max-width:420px){.cc{grid-template-columns:110px 1fr;gap:16px}}
 </style>
 </head>
 <body>
@@ -110,26 +112,19 @@ a.home{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 16px
 <h2>Courses</h2>
 <p class="lead">University course materials. Every app works offline once opened, on phones and computers.</p>
 <div class="grid">
-<article class="course">
-<h3><a href="/linguistics-1/" style="color:inherit;text-decoration:none">Introduction to Linguistics 1</a></h3>
-<p class="meta" style="margin:4px 0 0"><a href="/linguistics-1/">Course page</a></p>
-<ul>
-<li><div>Textbook<br><span>Read and listen, with search</span></div><a href="/linguistics-1/textbook.html">Open</a></li>
-<li><div>Multiple-choice exercises<br><span>Practise and check your answers</span></div><a href="/linguistics-1/exercises.html">Open</a></li>
-<li><div>Lessons<br><span>The slides from class</span></div><a href="/linguistics-1/lessons.html">Open</a></li>
-</ul>
+<article class="course cc">
+<a class="ccover" href="/linguistics-1/" aria-label="Introduction to Linguistics 1: course page"><img src="/linguistics-1/cover.jpg" width="720" height="1017" alt="Cover of Introduction to Linguistics 1" loading="lazy"></a>
+<div><h3><a href="/linguistics-1/" style="color:inherit;text-decoration:none">Introduction to Linguistics 1</a></h3>
+<p class="meta" style="margin:8px 0 0">Textbook, multiple-choice exercises and lessons, as offline apps.</p>
+<div class="btns"><a class="btn main" href="/linguistics-1/">Course page</a></div></div>
 </article>
-<article class="course s">
-<h3><a href="/sociolinguistics/" style="color:inherit;text-decoration:none">Introduction to Sociolinguistics: Language in Society</a></h3>
-<p class="meta" style="margin:4px 0 0"><a href="/sociolinguistics/">Course page</a></p>
-<ul>
-<li><div>Textbook<br><span>Read and listen, with search</span></div><a href="/sociolinguistics/textbook.html">Open</a></li>
-<li><div>Multiple-choice exercises<br><span>Practise and check your answers</span></div><a href="/sociolinguistics/exercises.html">Open</a></li>
-<li><div>Lessons<br><span>The slides from class</span></div><a href="/sociolinguistics/lessons.html">Open</a></li>
-</ul>
+<article class="course cc s">
+<a class="ccover" href="/sociolinguistics/" aria-label="Introduction to Sociolinguistics: Language in Society: course page"><img src="/sociolinguistics/cover.jpg" width="720" height="1017" alt="Cover of Introduction to Sociolinguistics: Language in Society" loading="lazy"></a>
+<div><h3><a href="/sociolinguistics/" style="color:inherit;text-decoration:none">Introduction to Sociolinguistics: Language in Society</a></h3>
+<p class="meta" style="margin:8px 0 0">Textbook, multiple-choice exercises and lessons, as offline apps.</p>
+<div class="btns"><a class="btn main" href="/sociolinguistics/">Course page</a></div></div>
 </article>
 </div>
-<p class="tip">On a phone, open an app and choose “Add to Home Screen” from the browser menu to keep it like an app.</p>
 </section>
 
 <section data-cat="data" id="data">
