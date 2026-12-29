@@ -67,7 +67,7 @@ footer{border-top:1px solid var(--line);padding:22px 20px;color:var(--mut);font-
 a.home{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 16px 0 13px;border:1px solid var(--line);background:var(--card);color:var(--ink)!important;border-radius:999px;text-decoration:none!important;font-size:15px;font-weight:600}a.home svg{width:18px;height:18px}
 #cats{display:flex;gap:8px;flex-wrap:wrap}nav .wrap{align-items:center}nav a.home{height:38px}
 @media (max-width:700px){#cats{order:3;flex-basis:100%}}
-.cc{display:grid;grid-template-columns:140px minmax(0,1fr);gap:20px;align-items:start}.ccover img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.14);transition:transform .15s}.ccover:hover img,.ccover:focus-visible img{transform:translateY(-3px)}
+#courses .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}.cc{display:grid;grid-template-columns:140px minmax(0,1fr);gap:20px;align-items:start}.ccover img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.14);transition:transform .15s}.ccover:hover img,.ccover:focus-visible img{transform:translateY(-3px)}
 @media (max-width:420px){.cc{grid-template-columns:110px minmax(0,1fr);gap:16px}}@media (max-width:360px){.cc{grid-template-columns:88px minmax(0,1fr);gap:14px}.cc h3{font-size:18px}}
 .nw{white-space:nowrap}@media (max-width:360px){.nw{white-space:normal}}
 .lead2{margin:0 0 18px;max-width:780px}.bks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}.bk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;border-top:5px solid var(--acc);display:flex;flex-direction:column}.bk .bcover{display:block;width:170px;margin:0 auto 16px}.bk .bcover img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.14);transition:transform .15s}a.bcover:hover img,a.bcover:focus-visible img{transform:translateY(-3px)}.bk h3{margin:0;font-size:19px;line-height:1.3}.bk .sub{margin:4px 0 6px}.bk .ed{margin:0;color:var(--mut);font-size:15px}.bk.off{border-top-color:var(--line)}.bk.off .bcover img{opacity:.5;box-shadow:none}.bk.off h3,.bk.off .sub{opacity:.6}.bk[dir=rtl] h3{font-size:21px;font-family:"Amiri","Noto Naskh Arabic","Segoe UI",serif}
@@ -137,6 +137,12 @@ a.home{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 16px
 <div><h3><a href="/linguistics-1/" style="color:inherit;text-decoration:none">Introduction to Linguistics 1</a></h3>
 <p class="meta" style="margin:8px 0 0">Textbook, multiple-choice exercises and lessons, as offline apps.</p>
 <div class="btns"><a class="btn main" href="/linguistics-1/">Course page</a></div></div>
+</article>
+<article class="course cc">
+<a class="ccover" href="/linguistics-2/" aria-label="Introduction to Linguistics 2: course page"><img src="/linguistics-2/cover.jpg" width="720" height="1016" alt="Cover of Introduction to Linguistics 2" loading="lazy"></a>
+<div><h3><a href="/linguistics-2/" style="color:inherit;text-decoration:none">Introduction to <span class="nw">Linguistics 2</span></a></h3>
+<p class="meta" style="margin:8px 0 0">Textbook, multiple-choice exercises and lessons, as offline apps.</p>
+<div class="btns"><a class="btn main" href="/linguistics-2/">Course page</a></div></div>
 </article>
 <article class="course cc s">
 <a class="ccover" href="/sociolinguistics/" aria-label="Introduction to Sociolinguistics: Language in Society: course page"><img src="/sociolinguistics/cover.jpg" width="720" height="1017" alt="Cover of Introduction to Sociolinguistics: Language in Society" loading="lazy"></a>
