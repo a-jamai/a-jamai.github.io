@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Statistics – Abdeslam Jamai</title>
+<meta name="description" content="How often the open-access books and course apps of Abdeslam Jamai are opened and downloaded.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Abdeslam Jamai">
+<meta property="og:title" content="Statistics – books and course apps">
+<meta property="og:description" content="Views and downloads of the open-access books and the course apps.">
+<meta property="og:url" content="https://a-jamai.github.io/statistics/">
+<meta property="og:image" content="https://a-jamai.github.io/works/preview-works.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#eceaf4">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{--ink:#2f3140;--mut:#6b6e7e;--bg:#faf8f5;--card:#ffffff;--line:#e8e4dd;--acc:#5f6f9e;--acc2:#b39360;--head:#eceaf4;--headink:#2f3140;--headmut:#5e6175;--soft:#f3efe6;--btnink:#ffffff}
+:root[data-theme=dark]{--ink:#e6e6ec;--mut:#a3a5b4;--bg:#17181f;--card:#20222b;--line:#30323e;--acc:#9fb0de;--acc2:#d4b886;--head:#21232e;--headink:#eceef6;--headmut:#a9acbd;--soft:#262833;--btnink:#17181f}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#e6e6ec;--mut:#a3a5b4;--bg:#17181f;--card:#20222b;--line:#30323e;--acc:#9fb0de;--acc2:#d4b886;--head:#21232e;--headink:#eceef6;--headmut:#a9acbd;--soft:#262833;--btnink:#17181f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",Roboto,"Noto Sans",system-ui,sans-serif}
+a{color:var(--acc)}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+header{background:var(--head);color:var(--headink);padding:26px 0 30px;border-bottom:1px solid var(--line)}
+header .top{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:14px;margin-bottom:18px}
+header .top a{color:var(--headmut);text-decoration:none}
+#theme{width:40px;height:40px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:50%;padding:0;cursor:pointer;flex:none}#theme svg{width:20px;height:20px}
+.hero{display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:start}
+.hero img{width:100%;height:auto;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.14)}
+header h1{margin:0;font-size:clamp(28px,5vw,40px);line-height:1.12}
+.sub{color:var(--acc2);font-weight:600;margin:6px 0 12px}
+header p{margin:0 0 10px;color:var(--headmut)}
+main{padding:10px 0 40px}
+h2{font-size:23px;margin:34px 0 12px}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.app{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;border-top:5px solid var(--acc);display:flex;flex-direction:column}
+.app h3{margin:0;font-size:20px}
+.app p{margin:8px 0 0;color:var(--mut);font-size:15px;flex:1}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:15px;padding:10px 16px;border-radius:9px;border:1px solid var(--acc);color:var(--acc)}
+.btn.main{background:var(--acc);color:var(--btnink)}
+.size{font-size:13px;color:var(--mut);margin-top:10px}
+ol.les{columns:2;column-gap:36px;padding-left:22px;margin:0}
+ol.les li{margin:0 0 6px;break-inside:avoid}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.cite p{margin:0 0 10px;padding-left:28px;text-indent:-28px;font-size:15px}
+.tip{font-size:14px;color:var(--mut);margin-top:14px}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mut);font-size:14px}
+@media (max-width:640px){.hero{grid-template-columns:1fr}.hero img{max-width:180px}ol.les{columns:1}}
+a.home{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 16px 0 13px;border:1px solid var(--line);background:var(--card);color:var(--ink)!important;border-radius:999px;text-decoration:none!important;font-size:15px;font-weight:600}a.home svg{width:18px;height:18px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{padding:11px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--mut);font-weight:600;background:var(--soft)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.sum td{font-weight:700;border-bottom:0}
+tr.grp td{font-weight:700;background:var(--soft);font-size:15px}
+td a{text-decoration:none;font-weight:600}
+.tot{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:26px}
+.tot .box{border-top:5px solid var(--acc)}
+.tot .box:nth-child(2){border-top-color:var(--acc2)}
+.big{font-size:38px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.lbl{color:var(--mut);font-size:15px}
+#note{min-height:1.2em}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="top"><a class="home" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>Home</a><button id="theme" type="button" aria-label="Switch between light and dark mode" title="Dark mode"></button></div>
+<h1>Statistics</h1>
+<div class="sub">Views and downloads of the books and course apps</div>
+<p>How often each book and app has been opened online and how often it has been downloaded, counted since 29 December 2026.</p>
+</div></header>
+<main class="wrap">
+<div class="tot">
+<div class="box"><div class="big" id="bv">…</div><div class="lbl">views</div></div>
+<div class="box"><div class="big" id="bd">…</div><div class="lbl">downloads</div></div>
+</div>
+<h2>By book and app</h2>
+<table>
+<thead><tr><th>Title</th><th class="n">Views</th><th class="n">Downloads</th></tr></thead>
+<tbody>
+<tr class="grp"><td colspan="3">Books</td></tr>
+<tr data-p="/british-moroccans"><td><a href="/british-moroccans/">The British-Moroccans · English edition</a></td><td class="n v">…</td><td class="n d">…</td></tr>
+<tr data-p="/britanno-marocains"><td><a href="/britanno-marocains/">Les Britanno-Marocains · édition française</a></td><td class="n v">…</td><td class="n d">…</td></tr>
+<tr class="grp"><td colspan="3">Introduction to Sociolinguistics: Language in Society</td></tr>
+<tr data-p="/sociolinguistics/textbook"><td><a href="/sociolinguistics/textbook.html">Textbook</a></td><td class="n v">…</td><td class="n d">…</td></tr>
+<tr data-p="/sociolinguistics/exercises"><td><a href="/sociolinguistics/exercises.html">Multiple-choice exercises</a></td><td class="n v">…</td><td class="n d">…</td></tr>
+<tr data-p="/sociolinguistics/lessons"><td><a href="/sociolinguistics/lessons.html">Lessons</a></td><td class="n v">…</td><td class="n d">…</td></tr>
+<tr class="grp"><td colspan="3">Introduction to Linguistics 1</td></tr>
+<tr data-p="/linguistics-1/textbook"><td><a href="/linguistics-1/textbook.html">Textbook</a></td><td class="n v">…</td><td class="n d">…</td></tr>
+<tr data-p="/linguistics-1/exercises"><td><a href="/linguistics-1/exercises.html">Multiple-choice exercises</a></td><td class="n v">…</td><td class="n d">…</td></tr>
+<tr data-p="/linguistics-1/lessons"><td><a href="/linguistics-1/lessons.html">Lessons</a></td><td class="n v">…</td><td class="n d">…</td></tr>
+<tr class="grp"><td colspan="3">Introduction to Linguistics 2</td></tr>
+<tr data-p="/linguistics-2/textbook"><td><a href="/linguistics-2/textbook.html">Textbook</a></td><td class="n v">…</td><td class="n d">…</td></tr>
+<tr data-p="/linguistics-2/exercises"><td><a href="/linguistics-2/exercises.html">Multiple-choice exercises</a></td><td class="n v">…</td><td class="n d">…</td></tr>
+<tr data-p="/linguistics-2/lessons"><td><a href="/linguistics-2/lessons.html">Lessons</a></td><td class="n v">…</td><td class="n d">…</td></tr>
+<tr class="sum"><td>Total</td><td class="n" id="tv">…</td><td class="n" id="td">…</td></tr>
+</tbody>
+</table>
+<p class="tip" id="note">A view is counted each time a book or app is opened with an internet connection; a download, each time its “Download book” button is used. Use offline and in browsers that block counters is not included. New figures can take up to half an hour to appear. No personal data is collected.</p>
+</main>
+<footer><div class="wrap">© 2026 Abdeslam Jamai · Open access, CC BY 4.0 · <a href="/works/">All works</a></div></footer>
+<script>
+(function(){var b=document.getElementById("theme"),r=document.documentElement;
+function dark(){var t=r.dataset.theme;return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches}
+var moon='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',sun='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>';function lab(){var d=dark();b.innerHTML=d?sun:moon;b.title=d?"Light mode":"Dark mode"}lab();
+b.onclick=function(){var t=dark()?"light":"dark";r.dataset.theme=t;try{localStorage.setItem("theme",t)}catch(e){}lab()};})();
+</script>
+<script>
+(function(){var G="https://ajamai.goatcounter.com/counter/",loc=document.documentElement.lang||"en";
+function num(s){return parseInt(String(s).replace(/[^0-9]/g,""),10)||0}
+function get(p){return fetch(G+encodeURIComponent(p)+".json",{cache:"no-store"}).then(function(r){if(r.status==404)return 0;if(!r.ok)throw 0;return r.json().then(function(j){return num(j.count)})})}
+function f(n){return n.toLocaleString(loc)}
+var rows=[].slice.call(document.querySelectorAll("tr[data-p]")),V=0,D=0;
+Promise.all(rows.map(function(tr){var p=tr.dataset.p;return Promise.all([get(p),get(p+"/download")]).then(function(r){tr.querySelector(".v").textContent=f(r[0]);tr.querySelector(".d").textContent=f(r[1]);V+=r[0];D+=r[1]})})).then(function(){
+document.getElementById("tv").textContent=f(V);document.getElementById("td").textContent=f(D);document.getElementById("bv").textContent=f(V);document.getElementById("bd").textContent=f(D)}).catch(function(){
+document.querySelectorAll(".n,.big").forEach(function(e){if(e.textContent=="…")e.textContent="–"});
+document.getElementById("note").textContent="The figures could not be loaded. Check your internet connection, or turn off the blocker in your browser for this page, and reload."});
+})();
+</script>
+</body>
+</html>
