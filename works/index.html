@@ -74,6 +74,7 @@ a.home{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 16px
 .bk .desc{margin:12px 0 0;font-size:15.5px;line-height:1.55}.bk .btns{margin-top:auto;padding-top:16px}.bk.off .desc{opacity:.75}.bk[dir=rtl] .desc{font-size:17px;line-height:1.75}
 
 #books .bks{grid-template-columns:1fr}#books .bk{display:grid;grid-template-columns:140px minmax(0,1fr);column-gap:20px;align-content:start;align-items:start}#books .bk .bcover{grid-column:1;grid-row:1/span 7;width:auto;margin:0}#books .bk>:not(.bcover){grid-column:2}@media (max-width:420px){#books .bk{grid-template-columns:110px minmax(0,1fr);column-gap:16px}}@media (max-width:360px){#books .bk{grid-template-columns:88px minmax(0,1fr);column-gap:14px}}
+#books .bk[dir=rtl]{direction:ltr}#books .bk[dir=rtl]>:not(.bcover){direction:rtl;text-align:right}
 </style>
 </head>
 <body>
